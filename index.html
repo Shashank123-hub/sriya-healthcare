@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sriya.AI — Heart Disease, Predicted Before It Strikes</title>
+  <meta name="description" content="Clinician-grade risk prediction using Sriya’s Large Numerical Models (LNMs) and the SXI super‑feature. Explainable, CPU‑friendly, and tuned for care pathways." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html, body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; }
+    /* New layout: centered single-column narrative with breakout bands */
+    .shadow-soft { box-shadow: 0 10px 30px rgba(2,6,23,.12); }
+    .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+    .lift { transition: transform .25s ease, box-shadow .25s ease; }
+    .lift:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(2,6,23,.12); }
+    .stat { font-variant-numeric: tabular-nums; }
+    .band { background: linear-gradient(135deg, #0f172a 0%, #111827 100%); }
+    .accent { background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 40%, #0ea5e9 100%); }
+    .ink { position: relative; display: inline-block; }
+    .ink:after { content:""; position:absolute; left:0; bottom:0; height:2px; width:100%; background: linear-gradient(90deg, #38bdf8, #818cf8, #38bdf8); background-size:200% 100%; animation:ink 4s linear infinite; }
+    @keyframes ink { 0%{background-position:0% 50%} 100%{background-position:200% 50%} }
+    /* Vertical stepper */
+    .step:before { content:""; position:absolute; left:1rem; top:0; bottom:0; width:2px; background: linear-gradient(#cbd5e1, #94a3b8); }
+    .step li { position: relative; padding-left:3rem; }
+    .step li:before { content:""; position:absolute; left:0.8rem; top:0.5rem; width:14px; height:14px; border-radius:9999px; background:white; border:2px solid #6366f1; box-shadow:0 2px 6px rgba(2,6,23,.15); }
+    /* Sticky bottom CTA */
+    .sticky-cta { position: sticky; bottom: 0; }
+  </style>
+</head>
+<body class="bg-white text-slate-900">
+  <!-- Minimal header -->
+  <header class="bg-white/70 backdrop-blur supports-[backdrop-filter]:bg-white/70 sticky top-0 z-30 border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-6 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="h-8 w-8 rounded-lg bg-slate-900 text-white flex items-center justify-center">S</div>
+        <span class="font-semibold tracking-wide">SRIYA.AI</span>
+      </div>
+      <nav class="hidden sm:flex gap-5 text-sm">
+        <a href="#problem" class="hover:underline">Problem</a>
+        <a href="#solution" class="hover:underline">Solution</a>
+        <a href="#how" class="hover:underline">How</a>
+        <a href="#care" class="hover:underline">Care Pathways</a>
+        <a href="#proof" class="hover:underline">Proof</a>
+        <a href="#cta" class="hover:underline">Start</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO (single-column center) -->
+  <section class="band text-white">
+    <div class="max-w-3xl mx-auto px-6 py-16 text-center">
+      <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">Heart Disease, Predicted Before It Strikes</h1>
+      <p class="mt-4 text-lg text-white/85">Clinician‑grade risk prediction with <span class="ink font-semibold">Large Numerical Models (LNMs)</span> and the <span class="font-semibold">SXI</span> super‑feature — <em>explainable</em>, <em>CPU‑friendly</em>, and <em>ready for care teams</em>.</p>
+      <div class="mt-6 flex flex-wrap gap-3 justify-center">
+        <a href="#cta" class="inline-flex items-center rounded-xl bg-white px-5 py-3 text-slate-900 font-semibold shadow-soft hover:opacity-90">Start a Pilot</a>
+        <a href="#proof" class="inline-flex items-center rounded-xl px-5 py-3 ring-1 ring-white/30 text-white font-semibold hover:bg-white/10">See the Proof</a>
+      </div>
+      <p class="mt-3 text-[12px] text-white/70">Works with structured clinical data (labs, vitals, meds, history); no PHI leaves your environment in pilots.</p>
+    </div>
+  </section>
+
+  <!-- BREAKOUT metrics band (light) -->
+  <section class="bg-slate-50">
+    <div class="max-w-6xl mx-auto px-6 py-10">
+      <div class="grid sm:grid-cols-3 gap-4">
+        <div class="rounded-2xl bg-white p-5 ring-1 ring-slate-200 shadow-soft text-center reveal">
+          <div class="text-xs text-slate-600">Accuracy</div>
+          <div class="text-3xl font-extrabold stat" data-count="98.7">0</div>
+          <div class="text-[11px] text-slate-500">% on evaluation cohorts</div>
+        </div>
+        <div class="rounded-2xl bg-white p-5 ring-1 ring-slate-200 shadow-soft text-center reveal">
+          <div class="text-xs text-slate-600">AUC</div>
+          <div class="text-3xl font-extrabold">0.99</div>
+          <div class="text-[11px] text-slate-500">near‑perfect separation</div>
+        </div>
+        <div class="rounded-2xl bg-white p-5 ring-1 ring-slate-200 shadow-soft text-center reveal">
+          <div class="text-xs text-slate-600">False negatives</div>
+          <div class="text-3xl font-extrabold stat" data-count="<1">0</div>
+          <div class="text-[11px] text-slate-500">% at tuned thresholds</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section id="problem" class="max-w-3xl mx-auto px-6 py-14">
+    <h2 class="text-2xl sm:text-3xl font-bold tracking-tight reveal">The Problem</h2>
+    <p class="mt-3 text-slate-700 reveal">Cardio risk is multifactorial — vitals, labs, meds, history, lifestyle — and legacy models turn it into black‑box scores. Care teams need <em>clear reasons</em> and <em>actionable pathways</em>, not just a risk number.</p>
+    <div class="mt-6 grid sm:grid-cols-2 gap-4">
+      <div class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white reveal">
+        <div class="text-sm font-semibold text-slate-700">What’s at stake</div>
+        <ul class="mt-2 text-sm text-slate-600 space-y-2 list-disc pl-4">
+          <li>Missed prevention windows</li>
+          <li>Uneven care quality across sites</li>
+          <li>Costly readmissions & ED utilization</li>
+        </ul>
+      </div>
+      <div class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white reveal">
+        <div class="text-sm font-semibold text-slate-700">Where tools break</div>
+        <ul class="mt-2 text-sm text-slate-600 space-y-2 list-disc pl-4">
+          <li>Opaque AI with no explanations</li>
+          <li>GPU‑heavy stacks with slow inference</li>
+          <li>Scores that don’t map to care</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION (single column narrative) -->
+  <section id="solution" class="max-w-3xl mx-auto px-6 pb-6">
+    <h2 class="text-2xl sm:text-3xl font-bold tracking-tight reveal">The Sriya Solution</h2>
+    <p class="mt-3 text-slate-700 reveal">Sriya’s <strong>Large Numerical Models (LNMs)</strong> and the <strong>Sriya eXpert Index (SXI)</strong> <em>compress</em> many signals into a single score with thresholds that tie to care actions.</p>
+    <div class="mt-6 grid md:grid-cols-3 gap-4">
+      <div class="rounded-2xl p-5 ring-1 ring-slate-200 bg-white shadow-soft reveal">
+        <div class="text-sm font-semibold text-slate-700">Simplify</div>
+        <p class="mt-1 text-sm text-slate-600">SXI fuses 5–10 models → one score with high correlation to outcomes.</p>
+      </div>
+      <div class="rounded-2xl p-5 ring-1 ring-slate-200 bg-white shadow-soft reveal">
+        <div class="text-sm font-semibold text-slate-700">Explain</div>
+        <p class="mt-1 text-sm text-slate-600">Decision paths show the “why”: labs, vitals, meds that drove risk.</p>
+      </div>
+      <div class="rounded-2xl p-5 ring-1 ring-slate-200 bg-white shadow-soft reveal">
+        <div class="text-sm font-semibold text-slate-700">Operationalize</div>
+        <p class="mt-1 text-sm text-slate-600">Map bands → care playbooks and track adherence/outcomes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW (vertical stepper) -->
+  <section id="how" class="max-w-3xl mx-auto px-6 py-10">
+    <h2 class="text-2xl sm:text-3xl font-bold tracking-tight reveal">How it works</h2>
+    <ul class="mt-6 relative step space-y-6 reveal">
+      <li>
+        <h3 class="font-semibold">Unify clinical signals</h3>
+        <p class="text-sm text-slate-600 mt-1">Join <code>labs</code>, <code>vitals</code>, <code>meds</code>, <code>history</code>, <code>claims</code> (if available).</p>
+      </li>
+      <li>
+        <h3 class="font-semibold">Compute SXI</h3>
+        <p class="text-sm text-slate-600 mt-1">Ensemble converts models → single score per patient with confidence bands.</p>
+      </li>
+      <li>
+        <h3 class="font-semibold">Band to care</h3>
+        <p class="text-sm text-slate-600 mt-1">Thresholds map to care: diagnostics, meds optimization, lifestyle coaching.</p>
+      </li>
+      <li>
+        <h3 class="font-semibold">Close the loop</h3>
+        <p class="text-sm text-slate-600 mt-1">Update weekly; monitor adherence and outcomes; re‑tune by cost/safety.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- CARE PATHWAYS (cards, single column) -->
+  <section id="care" class="max-w-3xl mx-auto px-6 py-4">
+    <h2 class="text-2xl sm:text-3xl font-bold tracking-tight reveal">Care pathways by risk band</h2>
+    <div class="mt-6 grid gap-4">
+      <div class="rounded-2xl p-5 ring-1 ring-slate-200 bg-white shadow-soft reveal lift">
+        <div class="text-sm font-semibold text-slate-700">Band A — High risk</div>
+        <p class="mt-1 text-sm text-slate-600">Cardiology consult + diagnostics (e.g., ECG, echocardiogram). Medication optimization; close follow‑up.</p>
+      </div>
+      <div class="rounded-2xl p-5 ring-1 ring-slate-200 bg-white shadow-soft reveal lift">
+        <div class="text-sm font-semibold text-slate-700">Band B — Medium risk</div>
+        <p class="mt-1 text-sm text-slate-600">Primary care follow‑up; labs/vitals monitoring; targeted lifestyle interventions; meds check.</p>
+      </div>
+      <div class="rounded-2xl p-5 ring-1 ring-slate-200 bg-white shadow-soft reveal lift">
+        <div class="text-sm font-semibold text-slate-700">Band C — Low risk</div>
+        <p class="mt-1 text-sm text-slate-600">Preventive care; reminders; digital coaching; periodic reassessment.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF (centered cards) -->
+  <section id="proof" class="max-w-6xl mx-auto px-6 py-14">
+    <h2 class="max-w-3xl mx-auto text-2xl sm:text-3xl font-bold tracking-tight reveal">Proof</h2>
+    <div class="mt-6 grid md:grid-cols-3 gap-4">
+      <div class="rounded-2xl p-6 ring-1 ring-slate-200 bg-white shadow-soft reveal text-center">
+        <div class="text-xs text-slate-600">Accuracy</div>
+        <div class="text-3xl font-extrabold stat" data-count="98.7">0</div>
+        <div class="text-[11px] text-slate-500">% evaluation</div>
+      </div>
+      <div class="rounded-2xl p-6 ring-1 ring-slate-200 bg-white shadow-soft reveal text-center">
+        <div class="text-xs text-slate-600">AUC</div>
+        <div class="text-3xl font-extrabold">0.99</div>
+        <div class="text-[11px] text-slate-500">near‑perfect</div>
+      </div>
+      <div class="rounded-2xl p-6 ring-1 ring-slate-200 bg-white shadow-soft reveal text-center">
+        <div class="text-xs text-slate-600">Explainability</div>
+        <div class="text-3xl font-extrabold">FDA‑style</div>
+        <div class="text-[11px] text-slate-500">auditable paths</div>
+      </div>
+    </div>
+    <p class="max-w-3xl mx-auto mt-3 text-[12px] text-slate-500 reveal">Metrics shown reflect Sriya heart‑disease studies; run a blind pilot on your cohort to validate thresholds and bands.</p>
+  </section>
+
+  <!-- Sticky bottom CTA -->
+  <div class="sticky-cta">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="rounded-2xl bg-slate-900 text-white shadow-soft px-6 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div>
+          <div class="text-sm font-semibold">Ready to predict risk — and act on it?</div>
+          <div class="text-xs text-white/70">We’ll compute SXI on last quarter’s data and map bands to care.</div>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="mailto:sk@sriyaai.com?subject=Sriya%20Healthcare%20Pilot" class="inline-flex items-center rounded-xl bg-white px-4 py-2 text-slate-900 font-semibold shadow-soft hover:opacity-90">Start a Pilot</a>
+          <a href="https://sriya.ai" target="_blank" rel="noopener" class="inline-flex items-center rounded-xl px-4 py-2 ring-1 ring-white/30 text-white font-semibold hover:bg-white/10">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer id="cta" class="accent text-white mt-12">
+    <div class="max-w-6xl mx-auto px-6 py-12 text-center">
+      <h2 class="text-3xl font-extrabold">Safer hearts, smarter care.</h2>
+      <p class="mt-2 text-white/85">Explainable AI that turns multi‑dimensional risk into a 2‑D care decision.</p>
+      <div class="mt-5">
+        <a href="mailto:sk@sriyaai.com?subject=Sriya%20Healthcare%20Pilot" class="inline-flex items-center rounded-xl bg-white px-5 py-3 text-slate-900 font-semibold shadow-soft hover:opacity-90">Start a Pilot</a>
+      </div>
+      <p class="mt-4 text-[11px] text-white/70">© 2025 Sriya.AI — Healthcare Risk Microsite</p>
+    </div>
+  </footer>
+
+  <script>
+    // Reveal on scroll
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // Count-up stats
+    function animateCount(el) {
+      const raw = el.dataset.count || "0";
+      const isNum = !isNaN(parseFloat(raw));
+      const target = isNum ? parseFloat(raw) : 0;
+      const suffix = isNum ? "%" : "";
+      let start = 0;
+      const dur = 1200;
+      const t0 = performance.now();
+      function frame(t){
+        const p = Math.min(1, (t - t0) / dur);
+        const val = (start + (target - start) * p).toFixed(1);
+        el.textContent = isNum ? (val + suffix) : raw;
+        if (p < 1) requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    }
+    const statObserver = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if (e.isIntersecting){
+          animateCount(e.target);
+          statObserver.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.6 });
+    document.querySelectorAll('.stat').forEach(el => statObserver.observe(el));
+  </script>
+</body>
+</html>
